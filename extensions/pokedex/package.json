@@ -258,7 +258,7 @@
   "dependencies": {
     "@raycast/api": "^1.104.10",
     "@raycast/utils": "^2.2.3",
-    "axios": "^1.13.6",
+    "axios": "^1.15.0",
     "json2md": "^2.0.3",
     "lodash.debounce": "^4.0.8",
     "lodash.groupby": "^4.6.0",
