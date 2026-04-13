@@ -37,7 +37,7 @@
   ],
   "dependencies": {
     "@raycast/api": "^1.38.3",
-    "axios": "^0.30.3"
+    "axios": "^1.15.0"
   },
   "devDependencies": {
     "@types/node": "~16.10.0",
